@@ -397,3 +397,60 @@ h3 .badge { margin: 0 0 0 8px; font-size: 11px; }
   .tfoot .fcols { grid-template-columns: 1fr 1fr; gap: 24px; }
   .hero .slide { gap: 24px; }
 }
+
+/* ---- phone fixes (2026-12-10) ---- */
+.tfoot .fcols a { white-space: nowrap; }
+@media (max-width: 860px) {
+  /* home hero: normal flow instead of a fixed full-screen slide */
+  .hero.carousel { height: auto; min-height: 0; }
+  .hero .slide { position: relative; inset: auto; min-height: 0; padding: 104px 20px 48px; gap: 28px; justify-content: flex-start; }
+  .hero .scene { opacity: .35; }
+  .hero h1 { font-size: 36px; }
+  .hero .sub { font-size: 16px; }
+  .points { background: rgba(255, 255, 255, .86); border-radius: var(--r-tile); padding: 4px 0; }
+  .points li { padding: 12px 4px 0; }
+
+  /* tiles: size to content, smaller art */
+  .grid2 .tile, .grid3 .tile, .grid4 .tile, .grid2.two .tile, .rail .tile { height: auto; }
+  .tile .stage { height: 210px; padding: 8px 0 20px; }
+  .tile .stage .art { height: 100%; width: auto; max-width: 100%; }
+  .tile, .tile.small { padding: 24px 20px; }
+  .tile h3, .tile.small h3 { font-size: 24px; }
+
+  /* cards and demos tighter */
+  .cards { gap: 12px; }
+  .card { padding: 20px 20px 18px; }
+  .card h3 { font-size: 18px; }
+  .card p { font-size: 14px; margin-bottom: 12px; }
+  .tag { margin-bottom: 10px; }
+  .demos { margin-top: 32px; }
+
+  /* partners side by side */
+  .plogos { gap: 10px; flex-wrap: nowrap; }
+  .plogo { padding: 14px 16px; font-size: 18px; gap: 10px; }
+  .plogo .ms { grid-template-columns: 9px 9px; }
+  .plogo .ms i { width: 9px; height: 9px; }
+  .plogo .gg { font-size: 21px; width: 18px; }
+
+  /* banners: no empty gap */
+  .banner { height: auto; min-height: 0; padding: 72px 20px 64px; gap: 32px; justify-content: center; }
+
+  /* buttons in page content stretch */
+  .split .btn, .block .ctas .btn, .partners-cta .btn, .sec > .wrap > .ctas .btn { width: 100%; min-width: 0; }
+  .block .ctas { flex-direction: column; gap: 12px; }
+  .sec > .wrap > .ctas { flex-direction: column; align-items: stretch; gap: 12px; }
+
+  /* footer aligned with page gutter */
+  .tfoot { padding: 32px 0 36px; }
+  .tfoot .fcols { padding: 0 20px 28px; gap: 24px 16px; }
+  .tfoot nav { padding: 0 20px; }
+  .phero .in .stage { height: 240px; }
+  .intro { margin-bottom: 24px; }
+}
+@media (max-width: 380px) {
+  .hero h1 { font-size: 32px; }
+  .plogo { padding: 12px 12px; font-size: 16px; }
+}
+@media (max-width: 860px) {
+  form.form .btn, .formwrap .btn { width: 100%; min-width: 0; }
+}
